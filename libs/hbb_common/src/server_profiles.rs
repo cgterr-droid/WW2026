@@ -11,7 +11,7 @@ pub const PROFILE_OPTION: &str = "server-profile";
 pub const REVISION_OPTION: &str = "server-profile-revision";
 pub const PROFILE_STATE_OPTION: &str = "server-profile-state";
 pub const PROFILE_ERROR_OPTION: &str = "server-profile-error";
-pub const SERVER_PUBLIC_KEY: &str = "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM";
+pub const SERVER_PUBLIC_KEY: &str = "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM";
 pub const ENDPOINT_KEYS: &[&str] = &[
     "custom-rendezvous-server", "relay-server", "api-server", "key",
 ];
@@ -53,7 +53,7 @@ pub const PC_2: ServerProfile = ServerProfile {
     id_server: "8.8.8.8:25556",
     relay_server: "8.8.8.8:25557",
     api_server: "https://8.8.8.8",
-    voice_token_url: "http://8.8.8.8:10053",
+    voice_token_url: "http://8.8.8.8:25553",
 };
 
 pub const PC_PROFILES: &[ServerProfile] = &[PC_1, PC_2];
