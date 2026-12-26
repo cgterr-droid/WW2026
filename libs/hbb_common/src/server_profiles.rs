@@ -39,7 +39,7 @@ pub const ANDROID: ServerProfile = ServerProfile {
 // PC配置1
 pub const PC_1: ServerProfile = ServerProfile {
     id: "pc_1",
-    name: "服务器 46",
+    name: "服务器 48",
     id_server: "tbc.67324889.cn:25556",
     relay_server: "tbc.67324889.cn:25557",
     api_server: "https://tbc.67324889.cn",
@@ -49,7 +49,7 @@ pub const PC_1: ServerProfile = ServerProfile {
 // PC配置2
 pub const PC_2: ServerProfile = ServerProfile {
     id: "pc_2",
-    name: "服务器 47",
+    name: "服务器 49",
     id_server: "114.67.212.131:25556",
     relay_server: "114.67.212.131:25557",
     api_server: "https://114.67.212.131",
